@@ -1,0 +1,54 @@
+/* FlexIPTV design tokens: dark olive-charcoal, terracotta main + wheat accent, 5-10px corners */
+:root {
+  --bg: #161a12;
+  --bg-2: #1d2218;
+  --bg-3: #242a1e;
+  --panel: #242a1e;
+  --panel-2: #2b3224;
+  --surface: rgba(36, 42, 30, 0.6);
+  --surface-2: rgba(43, 50, 36, 0.65);
+  --border: rgba(238, 233, 220, 0.12);
+  --border-strong: rgba(238, 233, 220, 0.24);
+
+  --text: #eee9dc;
+  --text-2: #d6d0be;
+  --muted: #a9a592;
+
+  --c1: #d8663c;        /* crimson */
+  --c1-deep: #8a3a18;
+  --c2: #e6d8a8;        /* champagne gold */
+  --c3: #f0e6c4;        /* warm light */
+  --c3-soft: #f5eed6;
+  --ink: #161a12;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --danger: #ff9b9b;
+  --warn: #fbbf24;
+
+  --grad: #d8663c;
+  --grad-warm: #d8663c;
+  --grad-text: linear-gradient(#f0c9a8, #f0c9a8);
+  --shadow: 0 8px 24px -16px rgba(0, 0, 0, 0.6);
+  --glow: none;
+  --lift: 0 12px 28px -18px rgba(0, 0, 0, 0.7);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 3px;
+  --r-sm: 5px;
+  --r: 6px;
+  --r-lg: 10px;
+  --r-pill: 999px;
+
+  --container: 1200px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.65s;
+  --dur-fast: 0.2s;
+
+  color-scheme: dark;
+}
